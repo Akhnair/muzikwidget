@@ -14,3 +14,6 @@ Apple Music'te (Müzik uygulaması) çalan şarkıyı masaüstü widget'ında g�
 7. Masaüstüne sağ tık → Widget'ları Düzenle → "Müzik Widget".
 
 Gereksinim: macOS 14+.
+
+## Lisans
+MIT, bkz. [LICENSE](LICENSE).
