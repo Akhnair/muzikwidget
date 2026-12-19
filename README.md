@@ -4,6 +4,8 @@
 
 Apple Music'te (Müzik uygulaması) çalan şarkıyı masaüstü widget'ında gösterir: şarkı adı, sanatçı, albüm, kapak ve oynat/duraklat, ileri, geri düğmeleri.
 
+<p align="center"><img src="docs/widget.png" width="420" alt="Widget örneği (örnek verilerle)"></p>
+
 ## Kurulum
 1. `brew install xcodegen`
 2. Bu klasörde: `xcodegen`
