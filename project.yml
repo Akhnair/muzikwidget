@@ -1,0 +1,54 @@
+name: MuzikWidget
+options:
+  bundleIdPrefix: com.akhnair
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: 3GVHS8RX32
+targets:
+  MuzikWidget:
+    type: application
+    platform: macOS
+    sources: [App, Shared]
+    dependencies:
+      - target: MuzikWidgetExtension
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Müzik Widget
+        LSUIElement: true
+        NSAppleEventsUsageDescription: Müzik uygulamasında çalan şarkıyı widget'ta göstermek ve kontrol etmek için gerekli.
+    entitlements:
+      path: App/MuzikWidget.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups: [3GVHS8RX32.com.akhnair.muzikwidget]
+        com.apple.security.automation.apple-events: true
+        com.apple.security.temporary-exception.apple-events: [com.apple.Music]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.akhnair.muzikwidget
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+  MuzikWidgetExtension:
+    type: app-extension
+    platform: macOS
+    sources: [Widget, Shared]
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Müzik Widget
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/MuzikWidgetExtension.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups: [3GVHS8RX32.com.akhnair.muzikwidget]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.akhnair.muzikwidget.widget

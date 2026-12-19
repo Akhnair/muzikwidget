@@ -1,0 +1,20 @@
+# Yeniden üretilebilen / büyük klasörler (GitHub'a gitmez)
+.DS_Store
+node_modules/
+.next/
+dist/
+build/
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Pods/
+.gradle/
+__pycache__/
+.venv/
+venv/
+
+# Araç/oturum verileri (yerel yollar ve konuşma parçaları içerir)
+.claude-flow/
+.swarm/
+.claude/
